@@ -1,4 +1,4 @@
-<br/>
+﻿<br/>
 <p align="center">
   <a href="http://devlight.io">
       <img src ="https://drive.google.com/uc?export=download&id=0BxPO_UeS7wScLVBKck51Z1Rzb0E" alt="Devlight"/>
@@ -32,6 +32,14 @@ Navigation tab bar with colorful interactions.
         <td><img src="https://drive.google.com/uc?export=download&id=0BxPO_UeS7wScclZSSlU2ZE1qVVU"/></td>
     </tr>
 </table>
+
+#We can make zoom in on the middle of the navigation bar while hovering on middle from top to bottom and vise versa so that user can have more focus on that. For this we can use CSS to style that effect 
+Using the following code...
+```
+tranform: scale(1.05);
+trasition: transform 0.3s;
+```
+
 
 You can check the sample app [here](https://github.com/DevLight-Mobile-Agency/NavigationTabBar/tree/master/app).
 
