@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-02-28 07:31:24</sys_created_on>
+        <sys_id>d7f5a87853082210c5a35ef0a0490ee8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1635631_needit_csejeevanantham.x_1635631_needit.user</sys_name>
+        <sys_package display_value="needIt" source="x_1635631_needit">ac85643853082210c5a35ef0a0490e0a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="needIt">ac85643853082210c5a35ef0a0490e0a</sys_scope>
+        <sys_security_acl display_value="x_1635631_needit_csejeevanantham">d3f5a87853082210c5a35ef0a0490eb3</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_d7f5a87853082210c5a35ef0a0490ee8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-02-28 07:31:24</sys_updated_on>
+        <sys_user_role display_value="x_1635631_needit.user" name="x_1635631_needit.user">6c85e83853082210c5a35ef0a0490ec7</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

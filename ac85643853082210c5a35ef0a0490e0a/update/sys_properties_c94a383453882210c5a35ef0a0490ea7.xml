@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>Enable MariaDB INSTANT ALTER algorithms on the Now Platform</description>
+        <ignore_cache>false</ignore_cache>
+        <is_private>false</is_private>
+        <name>glide.db.instant_alter.enabled</name>
+        <read_roles/>
+        <suffix/>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-02-28 09:00:00</sys_created_on>
+        <sys_id>c94a383453882210c5a35ef0a0490ea7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>glide.db.instant_alter.enabled</sys_name>
+        <sys_package display_value="needIt" source="x_1635631_needit">ac85643853082210c5a35ef0a0490e0a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="needIt">ac85643853082210c5a35ef0a0490e0a</sys_scope>
+        <sys_update_name>sys_properties_c94a383453882210c5a35ef0a0490ea7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-02-28 09:00:00</sys_updated_on>
+        <type>boolean</type>
+        <value>true</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="delete_multiple" query="documentkey=c94a383453882210c5a35ef0a0490ea7"/>
+</record_update>
