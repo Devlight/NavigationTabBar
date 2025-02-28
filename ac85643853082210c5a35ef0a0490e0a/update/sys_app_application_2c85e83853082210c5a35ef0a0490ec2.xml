@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category/>
+        <description/>
+        <device_type>browser</device_type>
+        <hint/>
+        <name>needIt</name>
+        <order/>
+        <roles>x_1635631_needit.user</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-02-28 07:29:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2c85e83853082210c5a35ef0a0490ec2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>needIt</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="needIt" source="x_1635631_needit">ac85643853082210c5a35ef0a0490e0a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="needIt">ac85643853082210c5a35ef0a0490e0a</sys_scope>
+        <sys_update_name>sys_app_application_2c85e83853082210c5a35ef0a0490ec2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-02-28 07:29:19</sys_updated_on>
+        <title>needIt</title>
+        <view_name/>
+    </sys_app_application>
+</record_update>

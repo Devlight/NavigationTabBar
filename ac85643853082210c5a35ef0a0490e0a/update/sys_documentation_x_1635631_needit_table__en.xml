@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="needIt Table" language="en" table="x_1635631_needit_table">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>needIt Table</label>
+            <language>en</language>
+            <name>x_1635631_needit_table</name>
+            <plural>needIt Tables</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-02-28 07:29:20</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>needIt Table</sys_name>
+            <sys_package display_value="needIt" source="x_1635631_needit">ac85643853082210c5a35ef0a0490e0a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="needIt">ac85643853082210c5a35ef0a0490e0a</sys_scope>
+            <sys_update_name>sys_documentation_x_1635631_needit_table__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-02-28 07:29:20</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module">
+    <sys_ui_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="needIt">41852c3853082210c5a35ef0a0490ea0</application>
+        <filter/>
+        <name>needIt Table</name>
+        <order/>
+        <path/>
+        <path_relative_to_root>false</path_relative_to_root>
+        <roles>x_1635631_needit.user</roles>
+        <sys_class_name>sys_ui_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-02-28 07:29:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>85852c3853082210c5a35ef0a0490ea3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>needIt Table</sys_name>
+        <sys_package display_value="needIt" source="x_1635631_needit">ac85643853082210c5a35ef0a0490e0a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="needIt">ac85643853082210c5a35ef0a0490e0a</sys_scope>
+        <sys_update_name>sys_ui_module_85852c3853082210c5a35ef0a0490ea3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-02-28 07:29:21</sys_updated_on>
+        <table>x_1635631_needit_table</table>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+    </sys_ui_module>
+</record_update>
